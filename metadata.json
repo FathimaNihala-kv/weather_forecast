@@ -1,0 +1,17 @@
+{
+  "training_data": "data/seattle-weather.csv",
+  "temperature_target": "next-day temp_max (\u00b0C)",
+  "classification_target": "same-day observed weather category",
+  "training_date_range": [
+    "2012-01-01",
+    "2015-12-31"
+  ],
+  "rows": 1461,
+  "classification_labels": [
+    "drizzle",
+    "fog",
+    "rain",
+    "snow",
+    "sun"
+  ]
+}
